@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: Apache-Pulsar-Demo
+
+  pulsar:
+    client:
+      service-url: pulsar://localhost:6650   # Pulsar broker connection
+    admin:
+      service-url: http://localhost:8080     # Pulsar Admin REST API
+    producer:
+      topic-name: demo-topic                 # Producer will publish to this topic
+    consumer:
+      subscription-name: demo-subscription   # Consumer group name
+      subscription-type: Exclusive           # Exclusive / Shared / Failover / Key_Shared
